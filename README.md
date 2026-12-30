@@ -26,7 +26,7 @@ Points facing away from the camera are skipped, and a z-buffer keeps only the cl
 Moving details such as snow, blinking lights, the leash and the star's rays are added on top, then the grid is written into a `<pre>` element with neighboring characters of the same color grouped together, and `requestAnimationFrame` repeats the whole process to animate it.
 
 Inspired by Andy Sloane's [Donut math: how donut.c works](https://www.a1k0n.net/2011/07/20/donut-math.html).
-## [![Watch the video](https://img.youtube.com/vi/VIDEO_ID/maxresdefault.jpg)](https://www.youtube.com/watch?v=VIDEO_ID)
+## Video below
 <p align="center">
 https://github.com/user-attachments/assets/ded18057-0fc0-408b-9f54-07b8d3b3ca9c
 </p>
